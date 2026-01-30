@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #2b1b12;
+  color: #fff3e6;
+  padding: 20px;
+}
+
+textarea, input {
+  width: 300px;
+  padding: 8px;
+  margin: 5px 0;
+}
+
+button {
+  padding: 6px 10px;
+  margin: 4px;
+  background: #c08a5a;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e0a76b;
+}
+
+ul {
+  list-style: square;
+}
+
+#timer {
+  font-size: 32px;
+}

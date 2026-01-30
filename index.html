@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Albert Organisation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Albert Organisation</h1>
+  <p>Albert t’aide à t’organiser. Une chose à la fois 🐾</p>
+
+  <h2>1) Vide ta tête</h2>
+  <textarea id="dump" placeholder="Écris ici..."></textarea><br>
+  <button id="saveDump">Sauvegarder</button>
+  <button id="clearDump">Effacer</button>
+
+  <p id="msg"></p>
+
+  <h2>2) Priorités (max 3)</h2>
+  <input id="prioInput" placeholder="Nouvelle priorité">
+  <button id="addPrio">Ajouter</button>
+  <ul id="prioList"></ul>
+
+  <h2>3) Mode focus (25 min)</h2>
+  <input id="task" placeholder="Tâche unique">
+  <p id="timer">25:00</p>
+  <button id="start">Démarrer</button>
+  <button id="reset">Reset</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
